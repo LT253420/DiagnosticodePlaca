@@ -1,0 +1,276 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   NOVACELL - SISTEMA DE DIAGNOSTICO
+   Todos los estilos en un solo archivo para facilidad de edicion
+   ============================================================ */
+
+/* ==================== VARIABLES CSS ==================== */
+:root {
+  /* Colores principales - Color LED electronico */
+  --color-primary: #00eeffe3;
+  --color-primary-light: #33f8ff;
+  --color-primary-dark: #00adcc;
+  --color-primary-glow: rgba(0, 255, 221, 0.4);
+  --color-primary-subtle: rgba(0, 255, 221, 0.123);
+  --color-primary-luz: rgba(0, 255, 242, 0.466);
+  --color-primary-glow-mid: rgba(0, 255, 255, 0.205);
+
+  /* Colores de estado */
+  --color-warning: #ffaa00;
+  --color-error: #ff4444;
+  --color-info: #00aaff;
+  --color-success: #00ff68;
+
+  /*Color Secundario de cards*/
+  /* ==================== COLORES SECUNDARIOS ==================== */
+
+--color-red: #ff0000;
+--color-red-light: #ff3333;
+--color-red-dark: #cc0000;
+--color-red-glow: rgba(255, 0, 0, 0.4);
+--color-red-glow-mid: rgba(255, 0, 0, 0.205);
+--color-red-subtle: rgba(255, 0, 0, 0.08);
+--color-red-hover: rgba(255, 0, 0, 0.18);
+--border-red: rgba(255, 0, 0, 0.25);
+--border-red-hover: rgba(255, 0, 0, 0.5);
+--shadow-red: 0 0 20px rgba(255, 0, 0, 0.3);
+--shadow-red-strong: 0 0 30px rgba(255, 0, 0, 0.5);
+
+/* Color Violeta*/
+
+--color-purple: #a000d1;
+--color-purple-light: #a000d1;
+--color-purple-dark: #7d00a3;
+--color-purple-glow: rgba(162, 0, 255, 0.4);
+--color-purple-glow-mid: rgba(195, 0, 255, 0.205);
+--color-purple-subtle: rgba(225, 0, 255, 0.08);
+--color-purple-hover: rgba(204, 0, 255, 0.18);
+--border-purple: rgba(174, 0, 255, 0.25);
+--border-purple-hover: rgba(162, 0, 255, 0.5);
+--shadow-purple: 0 0 20px rgba(162, 0, 255, 0.3);
+--shadow-purple-strong: 0 0 30px rgba(153, 0, 255, 0.5);
+
+--color-white: #ffffff;
+--color-white-light: #ffffff;
+--color-white-dark: #a3a3a3;
+--color-white-glow: rgba(255, 255, 255, 0.4);
+--color-white-glow-mid: rgba(255, 255, 255, 0.205);
+--color-white-subtle: rgba(255, 255, 255, 0.08);
+--color-white-hover: rgba(255, 255, 255, 0.18);
+--border-white: rgba(255, 255, 255, 0.25);
+--border-white-hover: rgba(255, 255, 255, 0.5);
+--shadow-white: 0 0 20px rgba(255, 255, 255, 0.3);
+--shadow-white-strong: 0 0 30px rgba(255, 255, 255, 0.5);
+
+--color-green: #12d800;
+--color-green-light: #12d800;
+--color-green-dark: #3f962e;
+--color-green-glow: rgba(7, 216, 0, 0.4);
+--color-green-glow-mid: rgba(0, 221, 18, 0.205);
+--color-green-subtle: rgba(36, 214, 0, 0.08);
+--color-green-hover: rgba(7, 206, 0, 0.18);
+--border-green: rgba(21, 255, 0, 0.25);
+--border-green-hover: rgba(0, 255, 13, 0.5);
+--shadow-green: 0 0 20px rgba(30, 255, 0, 0.3);
+--shadow-green-strong: 0 0 30px rgba(0, 255, 13, 0.5);
+
+  /* Fondos */
+  --bg-base: #0a0a0a;
+  --bg-surface: #111111;
+  --bg-elevated: #1a1a1a;
+
+  /* Texto */
+  --text-primary: #ffffff;
+  --text-secondary: #a0a0a0;
+  --text-muted: #606060;
+  --text-tertiary: #404040;
+
+  /* Bordes */
+  --border-color: rgba(0, 255, 234, 0.25);
+  --border-color-hover: rgba(0, 255, 242, 0.5);
+
+  /* Sombras */
+  --shadow-glow: 0 0 20px rgba(0, 247, 255, 0.3);
+  --shadow-glow-strong: 0 0 30px rgba(0, 255, 255, 0.5);
+
+  /* Tipografia */
+  --font-mono: 'JetBrains Mono', 'Consolas', 'Monaco', monospace;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Transiciones */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ==================== MODO CLARO ==================== */
+.light-mode {
+  --bg-base: #e7e7e7;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --text-primary: #1a1a1a;
+  --text-secondary: #505050;
+  --text-muted: #808080;
+  --text-tertiary: #a0a0a0;
+  --border-color: rgba(0, 180, 180, 0.3);
+  --border-color-hover: rgba(0, 174, 180, 0.6);
+  --color-primary: #00b0a7;
+  --color-primary-glow: rgba(0, 155, 176, 0.3);
+  --color-primary-subtle: rgba(0, 176, 147, 0.1);
+
+  --color-red: #cc0000;
+  --color-red-glow: rgba(204, 0, 0, 0.3);
+  --color-red-subtle: rgba(204, 0, 0, 0.1);
+  --border-red: rgba(204, 0, 0, 0.3);
+  --border-red-hover: rgba(204, 0, 0, 0.267);
+
+  --color-green: #07cc00;
+  --color-green-glow: rgba(7, 204, 0, 0.3);
+  --color-green-subtle: rgba(0, 204, 17, 0.1);
+  --border-green: rgba(7, 204, 0, 0.3);
+  --border-green-hover: rgba(48, 204, 0, 0.267);
+}
+
+/* ==================== ESTILOS BASE ==================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-base);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.5;
+  overflow-x: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Fondo con patron de circuito */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(0, 255, 213, 0.02) 1px, transparent 1px),
+    linear-gradient(rgba(0, 247, 255, 0.02) 1px, transparent 1px),
+    radial-gradient(ellipse at 50% 0%, rgba(0, 255, 221, 0.08) 0%, transparent 60%);
+  background-size: 40px 40px, 40px 40px, 100% 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+/* ==================== TIPOGRAFIA ==================== */
+h1, h2, h3, h4 {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  color: var(--color-primary);
+}
+h3 {color: inherit}
+
+h1 { font-size: 2rem; text-shadow: 0 0 20px var(--color-primary-glow); }
+h2 { font-size: 1.5rem; text-shadow: 0 0 15px var(--color-primary-glow); }
+h3 { font-size: 1.25rem; }
+
+p {
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+/* ==================== ANIMACIONES ==================== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes hudAppear {
+  0% { opacity: 0; transform: scale(0.96); filter: blur(4px); }
+  50% { opacity: 0.8; transform: scale(1.01); filter: blur(2px); }
+  100% { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 15px rgba(0, 217, 255, 0.3); }
+  50% { box-shadow: 0 0 25px rgba(0, 238, 255, 0.5); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-4px); }
+  20%, 40%, 60%, 80% { transform: translateX(4px); }
+}
+
+@keyframes ripple {
+  to { transform: scale(4); opacity: 0; }
+}
+
+/* Clases de animacion */
+.animate-fadeIn { animation: fadeIn 0.25s var(--ease-out) forwards; }
+.animate-fadeInUp { animation: fadeInUp 0.4s var(--ease-out) forwards; }
+.animate-hudAppear { animation: hudAppear 0.5s var(--ease-out) forwards; }
+.animate-pulseGlow { animation: pulseGlow 2s ease-in-out infinite; }
+.animate-shake { animation: shake 0.4s ease-in-out; }
+.animate-shimmer { animation: shimmer 1.5s ease-in-out infinite; }
+
+/* Stagger delays */
+.stagger-1 { animation-delay: 50ms; }
+.stagger-2 { animation-delay: 100ms; }
+.stagger-3 { animation-delay: 150ms; }
+.stagger-4 { animation-delay: 200ms; }
+.stagger-5 { animation-delay: 250ms; }
+.stagger-6 { animation-delay: 300ms; }
+.stagger-7 { animation-delay: 350ms; }
+.stagger-8 { animation-delay: 400ms; }
+
+/* ==================== SCROLLBAR ==================== */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-surface); }
+::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--border-color-hover); }
+
+/* ==================== SELECCION ==================== */
+::selection { background: var(--color-primary-subtle); color: var(--color-primary); }
+::-moz-selection { background: var(--color-primary-subtle); color: var(--color-primary); }
+
+/* ==================== FOCUS ==================== */
+:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+button:focus-visible, input:focus-visible, a:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  box-shadow: var(--shadow-glow);
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 640px) {
+  html { font-size: 14px; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.25rem; }
+}
