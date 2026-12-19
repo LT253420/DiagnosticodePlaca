@@ -238,6 +238,7 @@ export const HowToUseScreen: React.FC<{ onBack: () => void }> = ({ onBack }) => 
                 <ul className="list-disc list-inside mt-2 space-y-1 text-sm">
                   <li>En Todas las mediciones vas a necesitar Un tester / multimetro.</li>
                   <li>Las mediciones pueden verse afectadas por un multimetro. Si este es de mala calidad, podés medir con otros.</li>
+                  <li>Vas a necesitar Entender como funciona una placa. Por lo que el curso de MICROSOLDADURA te ayudará a trabajar en este tema.</li>
                 </ul>
               </div>
 
