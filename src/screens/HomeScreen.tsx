@@ -140,7 +140,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ onNavigate }) => {
                   'text-[var(--color-primary)]'
                 )}
               >
-                36+
+                12+
               </div>
               <div className="text-xs text-[var(--text-muted)]">Fallas</div>
             </div>
@@ -157,7 +157,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ onNavigate }) => {
                   'text-[var(--color-primary)]'
                 )}
               >
-                120+
+                40+
               </div>
               <div className="text-xs text-[var(--text-muted)]">Soluciones</div>
             </div>
